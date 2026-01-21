@@ -1,0 +1,102 @@
+.navbar{
+        background-color: aqua;
+        padding: 15px 30px;
+        width: 100%;
+    }
+    .nav-container{
+        display:flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 90%;
+    }
+    .logo{
+        color: red;
+        font-size: 26px;
+        font-weight: bold;
+    }
+    .nav-menu{
+        display: flex;
+        list-style: none;
+        gap:40px;
+        color:black;
+    }
+    .nav-link{
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 18px;
+        }
+    .nav-link:hover{
+        background-color: black;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    .signup-btn:hover{
+        background-color:lime;
+        color: red;
+        padding: 8px 20px;
+        border: none;
+        }
+    main{
+        background-color:lime;
+        color: black;
+        padding: 20px;
+        border-radius: 10px;
+        margin:20px auto;
+        max-width: 1000px;
+    }
+    h1{
+        text-align: center;
+        color: red;
+        border-bottom: 2px solid red;
+        font-size: 42px;
+        font-weight: bold;
+    }
+    h2{
+        text-align: center;
+        color: black;
+        border-bottom: 2px solid blue;
+        font-size: 45px;
+        font-weight: bold;
+    }
+    .hero-image{
+        background-image: url("boy-5731001_1280.jpg");
+        height: 400px;
+        border-radius: 10px;
+        background-size: cover;
+        background-position: center;
+    }
+    .hero-text{
+        /*text-align:center ;*/
+        color: #a2ff00;
+        font-weight: bold;
+        font-size: 36px;
+        position: relative;
+        top:50%;
+    }
+
+    footer{
+        font-weight: bold;
+        color: red;
+
+    }
+    .frame{
+        margin-left: 200px;
+        border-radius: 10px;
+        font-weight: bold;
+    }
+    .copyrights{
+        font-weight: bold;
+        font-size: 40px;
+        text-align: center;
+    }
+.youtube{
+    display: flex;
+    justify-content: space-between;
+
+
+}
+.mine{
+    border-radius: 30px;
+margin-right: auto;
+}
